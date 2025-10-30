@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local data
+*.pkl
+*.csv
+
+# Logs
+*.log
+
+# VSCode files
+.vscode/
+
+# Docker
+*.pid
+*.tar
+
+# OS files
+.DS_Store
+Thumbs.db

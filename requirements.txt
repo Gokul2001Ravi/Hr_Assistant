@@ -1,0 +1,24 @@
+langchain
+langchain-community
+# faiss-cpu 
+numpy==1.26.4
+faiss-cpu==1.7.4
+fastapi
+uvicorn[standard]
+jinja2   
+python-dotenv     # manage API keys and config via .env
+pydantic
+python-multipart  # for file uploads (if needed)
+dataclasses-json  # convenient serializing dataclasses (optional)
+tqdm  
+langchain-google-genai        # Gemini integration with LangChain
+google-generativeai           # Official Gemini client
+#sentence-transformers   
+httpx
+aiohttp
+pandas
+# numpy
+setuptools                     
+
+#python rag_pipeline.py
+#python rag_embeddings_vectorstore.py

@@ -1,0 +1,17 @@
+name,skills,experience_years,projects,availability
+Ravi Kumar,"['Python', 'SQL', 'Pandas']",4,"['Data Cleaning Pipeline', 'Sales Forecasting Model']",Available
+Priya Sharma,"['Java', 'Spring Boot', 'Microservices']",5,"['Banking API', 'E-commerce Platform']",Busy
+Amit Verma,"['JavaScript', 'React', 'Node.js']",3,"['E-learning Portal', 'Chat Application']",Available
+Neha Singh,"['Python', 'Machine Learning', 'TensorFlow']",6,"['Image Recognition System', 'Healthcare Dashboard']",Available
+Rahul Mehta,"['C++', 'Embedded Systems']",8,"['IoT Device Firmware', 'Automated Sensor Network']",Busy
+Sneha Gupta,"['UI/UX Design', 'Figma', 'Adobe XD']",4,"['Mobile App Redesign', 'Travel Booking Website']",Available
+Vikram Patel,"['Python', 'Django', 'APIs']",5,"['Inventory Management System', 'CRM Tool']",Available
+Anjali Nair,"['Data Analysis', 'Excel', 'Power BI']",3,"['Sales Dashboard', 'Customer Insights Report']",Busy
+Suresh Iyer,"['Cloud', 'AWS', 'Docker']",7,"['Cloud Migration', 'CI/CD Pipeline Automation']",Available
+Meena Joshi,"['Project Management', 'Agile', 'Scrum']",10,"['ERP Implementation', 'Agile Transformation']",Busy
+Arjun Das,"['DevOps', 'CI/CD', 'Kubernetes']",6,"['Kubernetes Deployment', 'Monitoring System Setup']",Available
+Kavita Rao,"['Python', 'Data Science', 'NLP']",5,"['Chatbot Development', 'Text Classification Model']",Available
+Rohit Yadav,"['Java', 'Android', 'Kotlin']",4,"['Food Delivery App', 'Fitness Tracker']",Busy
+Tina Paul,"['Testing', 'Selenium', 'Postman']",3,"['E-commerce QA', 'Banking App Testing']",Available
+Manish Jain,"['C#', '.NET', 'Azure']",6,"['Billing Management System', 'Cloud API Gateway']",Available
+Divya Reddy,"['Frontend', 'HTML', 'CSS', 'JS']",2,"['Portfolio Website', 'Event Management Portal']",Available
